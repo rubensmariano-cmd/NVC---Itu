@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>NVC Itu · O que significa ser Igreja?</title>
 <meta name="theme-color" content="#1f3d32">
+<link rel="icon" href="logo-nvc-icon.png">
 <style>
 :root {
   --safe-t: env(safe-area-inset-top, 0px);
@@ -73,6 +74,22 @@ h2.sec { font-family: var(--serif); font-size: 1.12rem; margin: 1.1rem 0 .35rem;
 .saiba h2 { font-size: .95rem; margin-bottom: .35rem; }
 .pergunta { background: #fff8e8; border-radius: 14px; padding: .9rem 1rem; margin: 1rem 0; }
 .pergunta strong { color: var(--gold); display: block; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: .3rem; }
+.reflexao {
+  background: var(--paper);
+  border-radius: 16px;
+  padding: 1rem 1.05rem 1.05rem;
+  margin: 1.15rem 0 0;
+  box-shadow: 0 8px 22px rgba(31,61,50,.07);
+}
+.reflexao strong {
+  display: block;
+  color: var(--leaf);
+  font-size: .72rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  margin-bottom: .45rem;
+}
+.reflexao p { margin: 0; }
 .ref {
   appearance: none; border: 0; cursor: pointer; background: transparent;
   color: var(--verse); font-weight: 650; text-decoration: underline; text-underline-offset: 3px;
@@ -96,8 +113,8 @@ h2.sec { font-family: var(--serif); font-size: 1.12rem; margin: 1.1rem 0 .35rem;
 .capa {
   padding: 0;
   background:
-    linear-gradient(180deg, rgba(31,61,50,.15) 0%, rgba(31,61,50,.82) 100%),
-    #1f3d32;
+    radial-gradient(circle at 50% 28%, #2a5244 0%, transparent 42%),
+    linear-gradient(180deg, #163028 0%, #1f3d32 55%, #14241e 100%);
   color: #f7f3ea;
 }
 .capa .wrap {
@@ -105,6 +122,19 @@ h2.sec { font-family: var(--serif); font-size: 1.12rem; margin: 1.1rem 0 .35rem;
   display: flex; flex-direction: column;
 }
 .selo { font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: #d9c48a; }
+.logo-capa {
+  width: 148px;
+  height: auto;
+  display: block;
+  margin: 10px auto 12px;
+  filter: drop-shadow(0 8px 18px rgba(0,0,0,.28));
+}
+.logo-lista {
+  width: 92px;
+  height: auto;
+  display: block;
+  margin: 2px 0 12px;
+}
 .capa h1 { font-family: var(--serif); font-size: 2.15rem; line-height: 1.15; margin: 14px 0 10px; color: #fff; }
 .capa .sub { opacity: .88; max-width: 22em; }
 .capa-meio { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; }
@@ -114,6 +144,15 @@ h2.sec { font-family: var(--serif); font-size: 1.12rem; margin: 1.1rem 0 .35rem;
   border-radius: 999px; padding: .85rem 1rem; margin-top: 18px;
 }
 .nota { margin-top: 14px; font-size: .75rem; opacity: .7; text-align: center; }
+.periodo {
+  margin-top: 14px;
+  background: var(--paper);
+  border-radius: 14px;
+  padding: 12px 14px;
+  font-size: .86rem;
+  color: var(--muted);
+}
+.periodo b { color: var(--green); }
 ul.lista { margin: .4rem 0 1rem 1.1rem; }
 ul.lista li { margin: .35rem 0; }
 </style>
@@ -121,12 +160,13 @@ ul.lista li { margin: .35rem 0; }
 <body>
 <section class="view on capa" id="view-home">
   <div class="wrap">
-    <div class="selo">Igreja Nova Vida em Cristo · Itu</div>
+    <img class="logo-capa" src="logo-nvc.png" alt="Igreja Nova Vida em Cristo Itu">
+    <div class="selo" style="text-align:center">Igreja Nova Vida em Cristo · Itu</div>
     <div class="capa-meio">
       <h1>O que significa<br>ser Igreja?</h1>
       <p class="sub">Identidade, fundamento, comunhão e missão do povo de Deus. Estudo bíblico para discipulado.</p>
       <a class="btn" href="#lista">Começar o estudo</a>
-      <p class="nota">8 capítulos · toque no verde para ler a ARC</p>
+      <p class="nota">8 aulas · 2 fev a 29 mar 2027 · tudo aberto para o pastor</p>
     </div>
   </div>
 </section>
@@ -135,42 +175,45 @@ ul.lista li { margin: .35rem 0; }
   <div class="wrap">
     <div class="top"><a href="#inicio">Início</a><div class="grow"></div><button type="button" data-zoom="-">A−</button><button type="button" data-zoom="+">A+</button></div>
     <header class="hero">
+      <img class="logo-lista" src="logo-nvc-escuro.png" alt="Igreja Nova Vida em Cristo Itu">
       <div class="badge">Discipulado</div>
       <h1>O que significa ser Igreja?</h1>
-      <p>Igreja Nova Vida em Cristo · Itu. Depois o pastor pode juntar ou partir estes capítulos em aulas.</p>
+      <p>Igreja Nova Vida em Cristo · Itu. Oito aulas. Sem trava — o pastor avalia e pode ajustar.</p>
     </header>
+    <div class="periodo"><b>Proposta:</b> 2 de fevereiro a 29 de março de 2027. Todas as aulas abertas para avaliação.</div>
     <div class="grid">
-      <a class="card" href="#cap-1"><div class="num"><small>Cap.</small><b>1</b></div><div><h3>O significado de Igreja</h3><p>Atos 2:42-47 · 1 Pedro 2:9</p></div><span class="go">›</span></a>
-      <a class="card" href="#cap-2"><div class="num"><small>Cap.</small><b>2</b></div><div><h3>Igreja Universal e Igreja Local</h3><p>Efésios 1:22-23</p></div><span class="go">›</span></a>
-      <a class="card" href="#cap-3"><div class="num"><small>Cap.</small><b>3</b></div><div><h3>O fundamento da Igreja</h3><p>Jesus Cristo · Mt 16:18</p></div><span class="go">›</span></a>
-      <a class="card" href="#cap-4"><div class="num"><small>Cap.</small><b>4</b></div><div><h3>As imagens bíblicas da Igreja</h3><p>Corpo, noiva, templo, família</p></div><span class="go">›</span></a>
-      <a class="card" href="#cap-5"><div class="num"><small>Cap.</small><b>5</b></div><div><h3>A missão da Igreja</h3><p>Adorar, edificar, servir, anunciar</p></div><span class="go">›</span></a>
-      <a class="card" href="#cap-6"><div class="num"><small>Cap.</small><b>6</b></div><div><h3>O que a Igreja não é</h3><p>Nem clube, nem espetáculo</p></div><span class="go">›</span></a>
-      <a class="card" href="#cap-7"><div class="num"><small>Cap.</small><b>7</b></div><div><h3>Como viver como Igreja</h3><p>Atos 2:42-47</p></div><span class="go">›</span></a>
-      <a class="card" href="#cap-8"><div class="num"><small>Cap.</small><b>8</b></div><div><h3>Reflexão e compromisso</h3><p>Desafio da semana · oração</p></div><span class="go">›</span></a>
+      <a class="card" href="#aula-1"><div class="num"><small>Aula</small><b>1</b></div><div><h3>O significado de Igreja</h3><p>Atos 2:42-47 · 1 Pedro 2:9</p></div><span class="go">›</span></a>
+      <a class="card" href="#aula-2"><div class="num"><small>Aula</small><b>2</b></div><div><h3>Igreja Universal e Igreja Local</h3><p>Efésios 1:22-23</p></div><span class="go">›</span></a>
+      <a class="card" href="#aula-3"><div class="num"><small>Aula</small><b>3</b></div><div><h3>O fundamento da Igreja</h3><p>Jesus Cristo · Mt 16:18</p></div><span class="go">›</span></a>
+      <a class="card" href="#aula-4"><div class="num"><small>Aula</small><b>4</b></div><div><h3>As imagens bíblicas da Igreja</h3><p>Corpo, noiva, templo, família</p></div><span class="go">›</span></a>
+      <a class="card" href="#aula-5"><div class="num"><small>Aula</small><b>5</b></div><div><h3>A missão da Igreja</h3><p>Adorar, edificar, servir, anunciar</p></div><span class="go">›</span></a>
+      <a class="card" href="#aula-6"><div class="num"><small>Aula</small><b>6</b></div><div><h3>O que a Igreja não é</h3><p>Nem clube, nem espetáculo</p></div><span class="go">›</span></a>
+      <a class="card" href="#aula-7"><div class="num"><small>Aula</small><b>7</b></div><div><h3>Como viver como Igreja</h3><p>Atos 2:42-47</p></div><span class="go">›</span></a>
+      <a class="card" href="#aula-8"><div class="num"><small>Aula</small><b>8</b></div><div><h3>Reflexão e compromisso</h3><p>Desafio da semana · oração</p></div><span class="go">›</span></a>
     </div>
   </div>
 </section>
 
-<section class="view" id="view-cap-1">
+<section class="view" id="view-aula-1">
   <div class="wrap">
     <div class="top"><a href="#lista">Lista</a><div class="grow"></div><button type="button" data-zoom="-">A−</button><button type="button" data-zoom="+">A+</button></div>
-    <header class="hero"><div class="badge">Capítulo 1</div><h1>O significado de Igreja</h1></header>
+    <header class="hero"><div class="badge">Aula 1</div><h1>O significado de Igreja</h1></header>
     <div class="meta"><div class="box"><h2>Texto-base</h2><p><button type="button" class="ref" data-ref="at24247">Atos 2:42-47</button></p></div><div class="box"><h2>Identidade</h2><p><button type="button" class="ref" data-ref="1pe29">1 Pedro 2:9</button></p></div></div>
     <article>
       <p>A palavra grega <em>ekklesia</em> designa uma assembleia ou congregação. Não significa, por si só, simplesmente “chamados para fora”; contudo, a ideia de um povo convocado por Deus ilustra a identidade cristã: fomos chamados das trevas para a luz e reunidos em Cristo.</p>
       <p>A Igreja não é apenas um edifício, uma instituição ou um clube social. É um povo que pertence a Deus, unido pela fé em Jesus Cristo e chamado a viver segundo a sua Palavra.</p>
       <div class="saiba"><p>Não fomos chamados apenas para ocupar um lugar nos cultos, mas para manifestar Cristo por meio da nossa maneira de viver.</p></div>
       <div class="pergunta"><strong>Para conversar</strong>Se alguém observar minha vida durante a semana, conseguirá perceber que pertenço a Jesus?</div>
+      <div class="reflexao"><strong>Para quem está começando</strong><p>Se você acabou de entregar a vida a Jesus, talvez ainda pense que igreja é só o lugar do domingo. A Bíblia mostra outra coisa: igreja somos nós. Deus te chamou para perto Dele e te colocou junto de outras pessoas que também crêem. Você não precisa entender tudo agora. Precisa saber que não está sozinho. Ir ao culto importa, mas ser igreja é viver a semana como alguém que pertence a Jesus. Nesta semana, converse com alguém da igreja. Diga o seu nome. Dê o primeiro passo de pertencer de verdade.</p></div>
     </article>
-    <div class="pager"><a class="top-link" href="#lista">Lista</a><a class="top-link" href="#cap-2">Cap. 2 ›</a></div>
+    <div class="pager"><a class="top-link" href="#lista">Lista</a><a class="top-link" href="#aula-2">Aula 2 ›</a></div>
   </div>
 </section>
 
-<section class="view" id="view-cap-2">
+<section class="view" id="view-aula-2">
   <div class="wrap">
     <div class="top"><a href="#lista">Lista</a><div class="grow"></div><button type="button" data-zoom="-">A−</button><button type="button" data-zoom="+">A+</button></div>
-    <header class="hero"><div class="badge">Capítulo 2</div><h1>Igreja Universal e Igreja Local</h1></header>
+    <header class="hero"><div class="badge">Aula 2</div><h1>Igreja Universal e Igreja Local</h1></header>
     <article>
       <h2 class="sec">2.1 Igreja Universal</h2>
       <p>É o conjunto de todos os que verdadeiramente pertencem a Cristo, redimidos por seu sangue, em todos os lugares e épocas. É o Corpo de Cristo. <button type="button" class="ref" data-ref="ef12223">Efésios 1:22-23</button></p>
@@ -179,15 +222,16 @@ ul.lista li { margin: .35rem 0; }
       <p>É a expressão visível da comunidade cristã em determinado lugar. Os discípulos se reúnem para adorar, aprender, orar, servir e anunciar o Evangelho. <button type="button" class="ref" data-ref="at242">Atos 2:42</button> · <button type="button" class="ref" data-ref="1co12">1 Coríntios 1:2</button></p>
       <div class="saiba"><p>Não basta afirmar que fazemos parte do Corpo de Cristo; precisamos viver como membros desse Corpo, assumindo responsabilidade uns pelos outros.</p></div>
       <div class="pergunta"><strong>Para conversar</strong>Como posso contribuir para que a igreja local seja um lugar de comunhão, crescimento e cuidado?</div>
+      <div class="reflexao"><strong>Para quem está começando</strong><p>Existe uma igreja enorme, espalhada pelo mundo: todos os que realmente crêem em Jesus. Você faz parte dela. Mas Deus também quer que você tenha um lugar concreto — uma igreja local, com nome, endereço e pessoas de carne e osso. É ali que você aprende, ora, é cuidado e também cuida. Não basta dizer “eu sou cristão” e ficar longe das pessoas. Família se vive de perto. Chegue um pouco mais cedo. Fique um pouco depois. Deixe que a Nova Vida em Cristo Itu seja a sua casa espiritual, não só um endereço que você visita.</p></div>
     </article>
-    <div class="pager"><a class="top-link" href="#cap-1">‹ Cap. 1</a><a class="top-link" href="#lista">Lista</a><a class="top-link" href="#cap-3">Cap. 3 ›</a></div>
+    <div class="pager"><a class="top-link" href="#aula-1">‹ Aula 1</a><a class="top-link" href="#lista">Lista</a><a class="top-link" href="#aula-3">Aula 3 ›</a></div>
   </div>
 </section>
 
-<section class="view" id="view-cap-3">
+<section class="view" id="view-aula-3">
   <div class="wrap">
     <div class="top"><a href="#lista">Lista</a><div class="grow"></div><button type="button" data-zoom="-">A−</button><button type="button" data-zoom="+">A+</button></div>
-    <header class="hero"><div class="badge">Capítulo 3</div><h1>O fundamento da Igreja é Jesus Cristo</h1></header>
+    <header class="hero"><div class="badge">Aula 3</div><h1>O fundamento da Igreja é Jesus Cristo</h1></header>
     <div class="meta"><div class="box"><h2>Texto-base</h2><p><button type="button" class="ref" data-ref="ef21922">Efésios 2:19-22</button></p></div><div class="box"><h2>A pedra</h2><p><button type="button" class="ref" data-ref="mt1618">Mateus 16:18</button></p></div></div>
     <article>
       <p>Toda edificação precisa de fundamento sólido. A Igreja não está edificada sobre a personalidade de um pastor, a capacidade de um líder, o poder financeiro ou as preferências dos membros. Seu fundamento é Jesus Cristo. <button type="button" class="ref" data-ref="1co311">1 Coríntios 3:11</button></p>
@@ -199,15 +243,16 @@ ul.lista li { margin: .35rem 0; }
         <li>Cristo é quem edifica: servimos com fidelidade, dependentes de Deus.</li>
       </ul></div>
       <div class="pergunta"><strong>Para conversar</strong>Jesus está apenas presente em nossa linguagem ou realmente ocupa o centro das nossas decisões?</div>
+      <div class="reflexao"><strong>Para quem está começando</strong><p>Quando a gente é novo na fé, é fácil achar que tudo depende do pastor, do louvor ou de como o culto “foi bom”. Isso ajuda, mas não segura a vida. O chão da igreja é Jesus. Se Ele não estiver no centro, qualquer coisa pode desabar. Você não precisa de um herói humano. Precisa de Cristo. Ore a Ele. Leia um pouco da Bíblia. Quando tiver dúvida, pergunte. Líderes existem para cuidar, não para ocupar o lugar de Jesus. Nesta semana, faça uma pergunta simples: nas minhas decisões, quem manda de verdade — o meu gosto ou o Senhor?</p></div>
     </article>
-    <div class="pager"><a class="top-link" href="#cap-2">‹ Cap. 2</a><a class="top-link" href="#lista">Lista</a><a class="top-link" href="#cap-4">Cap. 4 ›</a></div>
+    <div class="pager"><a class="top-link" href="#aula-2">‹ Aula 2</a><a class="top-link" href="#lista">Lista</a><a class="top-link" href="#aula-4">Aula 4 ›</a></div>
   </div>
 </section>
 
-<section class="view" id="view-cap-4">
+<section class="view" id="view-aula-4">
   <div class="wrap">
     <div class="top"><a href="#lista">Lista</a><div class="grow"></div><button type="button" data-zoom="-">A−</button><button type="button" data-zoom="+">A+</button></div>
-    <header class="hero"><div class="badge">Capítulo 4</div><h1>Quem é a Igreja segundo a Bíblia?</h1></header>
+    <header class="hero"><div class="badge">Aula 4</div><h1>Quem é a Igreja segundo a Bíblia?</h1></header>
     <article>
       <h2 class="sec">4.1 O Corpo de Cristo</h2>
       <p>Cristo é a cabeça; os cristãos são membros. Cada um tem função. Não somos concorrentes: somos membros uns dos outros. <button type="button" class="ref" data-ref="1co121227">1 Coríntios 12:12-27</button></p>
@@ -218,15 +263,16 @@ ul.lista li { margin: .35rem 0; }
       <h2 class="sec">4.4 A família de Deus</h2>
       <p>Em Cristo deixamos de ser estrangeiros. A igreja não é só um lugar onde assistimos: é família. <button type="button" class="ref" data-ref="ef219">Efésios 2:19</button></p>
       <div class="pergunta"><strong>Para conversar</strong>Qual dessas imagens bíblicas desafia mais a forma como tenho vivido minha participação na Igreja?</div>
+      <div class="reflexao"><strong>Para quem está começando</strong><p>A Bíblia usa figuras simples para a gente entender. A igreja é um corpo: cada um tem um jeito de ajudar, e ninguém sobra. É noiva: Jesus ama de verdade e espera fidelidade. É templo: Deus quer morar em nós, não só no salão. É família: você deixou de ser visita. Se você é novo, não se cobre para ser perfeito. Encaixe-se. Pergunte onde pode ajudar, mesmo que seja pouco. Um corpo precisa de todos os membros. Nesta semana, agradeça a Deus por ter um lugar. E peça a Ele: “Mostra como eu posso fazer parte”.</p></div>
     </article>
-    <div class="pager"><a class="top-link" href="#cap-3">‹ Cap. 3</a><a class="top-link" href="#lista">Lista</a><a class="top-link" href="#cap-5">Cap. 5 ›</a></div>
+    <div class="pager"><a class="top-link" href="#aula-3">‹ Aula 3</a><a class="top-link" href="#lista">Lista</a><a class="top-link" href="#aula-5">Aula 5 ›</a></div>
   </div>
 </section>
 
-<section class="view" id="view-cap-5">
+<section class="view" id="view-aula-5">
   <div class="wrap">
     <div class="top"><a href="#lista">Lista</a><div class="grow"></div><button type="button" data-zoom="-">A−</button><button type="button" data-zoom="+">A+</button></div>
-    <header class="hero"><div class="badge">Capítulo 5</div><h1>Qual é a missão da Igreja?</h1></header>
+    <header class="hero"><div class="badge">Aula 5</div><h1>Qual é a missão da Igreja?</h1></header>
     <article>
       <p><strong>Adoração</strong> — glorificar a Deus com toda a vida, não só com cânticos. <button type="button" class="ref" data-ref="rm121">Romanos 12:1</button></p>
       <p><strong>Edificação</strong> — crescer na Palavra, discipular, preparar os santos.</p>
@@ -236,15 +282,16 @@ ul.lista li { margin: .35rem 0; }
       <p><strong>Evangelização</strong> — fazer discípulos e anunciar Jesus. <button type="button" class="ref" data-ref="mt281920">Mateus 28:19-20</button></p>
       <div class="saiba"><p>A missão une adoração, formação, comunhão, serviço, misericórdia e evangelização. Nenhuma dessas dimensões deve apagar as demais.</p></div>
       <div class="pergunta"><strong>Para conversar</strong>Qual dessas dimensões da missão precisa ser fortalecida em nossa comunidade?</div>
+      <div class="reflexao"><strong>Para quem está começando</strong><p>Ser igreja não é só receber. Tem missão. Adorar é honrar a Deus com a vida inteira, não só com música. Crescer é aprender a Palavra. Comunhão é tratar o irmão como família. Servir é usar o que você tem — tempo, um sorriso, uma visita. Misericórdia é cuidar de quem sofre. Evangelizar é contar o que Jesus fez por você. Você não precisa fazer tudo sozinho. Escolha um pedaço e comece. Se ainda não sabe falar de Jesus, comece orando por alguém. Deus usa gente simples. Ele também quer usar você.</p></div>
     </article>
-    <div class="pager"><a class="top-link" href="#cap-4">‹ Cap. 4</a><a class="top-link" href="#lista">Lista</a><a class="top-link" href="#cap-6">Cap. 6 ›</a></div>
+    <div class="pager"><a class="top-link" href="#aula-4">‹ Aula 4</a><a class="top-link" href="#lista">Lista</a><a class="top-link" href="#aula-6">Aula 6 ›</a></div>
   </div>
 </section>
 
-<section class="view" id="view-cap-6">
+<section class="view" id="view-aula-6">
   <div class="wrap">
     <div class="top"><a href="#lista">Lista</a><div class="grow"></div><button type="button" data-zoom="-">A−</button><button type="button" data-zoom="+">A+</button></div>
-    <header class="hero"><div class="badge">Capítulo 6</div><h1>O que a Igreja não é</h1></header>
+    <header class="hero"><div class="badge">Aula 6</div><h1>O que a Igreja não é</h1></header>
     <article>
       <p>O problema não é ter organização, reuniões ou liderança. O problema é permitir que essas coisas tomem o lugar de Cristo e de sua missão.</p>
       <ul class="lista">
@@ -257,15 +304,16 @@ ul.lista li { margin: .35rem 0; }
         <li>Não existe apenas para si mesma: é enviada ao mundo.</li>
       </ul>
       <div class="pergunta"><strong>Para conversar</strong>Que hábitos podem nos levar a tratar a Igreja como consumidores, em vez de participantes?</div>
+      <div class="reflexao"><strong>Para quem está começando</strong><p>Igreja não é clube, show nem loja. Você não veio só para ser servido. Também não precisa fingir que está tudo bem. Aqui cabem pessoas em construção — e isso inclui você. O pastor não é dono da igreja; Jesus é. E ninguém cresce sozinho. Se você é novo, cuidado com dois extremos: só assistir de longe, ou se cobrar demais. Venha para participar. Traga suas dúvidas. Peça ajuda. E, quando puder, ajude alguém. Igreja de verdade não é palco para perfeitos. É caminho de gente que está aprendendo a seguir Jesus juntos.</p></div>
     </article>
-    <div class="pager"><a class="top-link" href="#cap-5">‹ Cap. 5</a><a class="top-link" href="#lista">Lista</a><a class="top-link" href="#cap-7">Cap. 7 ›</a></div>
+    <div class="pager"><a class="top-link" href="#aula-5">‹ Aula 5</a><a class="top-link" href="#lista">Lista</a><a class="top-link" href="#aula-7">Aula 7 ›</a></div>
   </div>
 </section>
 
-<section class="view" id="view-cap-7">
+<section class="view" id="view-aula-7">
   <div class="wrap">
     <div class="top"><a href="#lista">Lista</a><div class="grow"></div><button type="button" data-zoom="-">A−</button><button type="button" data-zoom="+">A+</button></div>
-    <header class="hero"><div class="badge">Capítulo 7</div><h1>Como viver como Igreja?</h1></header>
+    <header class="hero"><div class="badge">Aula 7</div><h1>Como viver como Igreja?</h1></header>
     <div class="meta"><div class="box"><h2>Texto-base</h2><p><button type="button" class="ref" data-ref="at24247">Atos 2:42-47</button></p></div><div class="box"><h2>Família</h2><p><button type="button" class="ref" data-ref="ef219">Efésios 2:19</button></p></div></div>
     <article>
       <p>A primeira comunidade perseverava na doutrina, na comunhão, no partir do pão e nas orações. Também era generosa e testemunhava.</p>
@@ -279,15 +327,16 @@ ul.lista li { margin: .35rem 0; }
       </ul>
       <div class="saiba"><p>A comunhão não acontece só porque estamos no mesmo ambiente. Ela cresce quando escolhemos nos aproximar, ouvir, cuidar e caminhar juntos.</p></div>
       <div class="pergunta"><strong>Para conversar</strong>Que atitude prática podemos iniciar nesta semana para fortalecer a comunhão da igreja?</div>
+      <div class="reflexao"><strong>Para quem está começando</strong><p>A primeira igreja fazia coisas simples: aprendia, orava, comia junto, cuidava uns dos outros e falava de Jesus. Nada disso precisa de diploma. Precisa de coração disposto. Escolha uma atitude nesta semana. Mande uma mensagem para um irmão. Ore cinco minutos pela igreja. Ofereça ajuda. Leia um trecho da Bíblia. Comunhão não nasce só porque estamos no mesmo salão. Nasce quando a gente se aproxima. Você é novo, então comece pequeno. Deus cresce o que começa com fidelidade. Peça a Ele: “Senhor, me ensina a viver como igreja, não só a frequentar”.</p></div>
     </article>
-    <div class="pager"><a class="top-link" href="#cap-6">‹ Cap. 6</a><a class="top-link" href="#lista">Lista</a><a class="top-link" href="#cap-8">Cap. 8 ›</a></div>
+    <div class="pager"><a class="top-link" href="#aula-6">‹ Aula 6</a><a class="top-link" href="#lista">Lista</a><a class="top-link" href="#aula-8">Aula 8 ›</a></div>
   </div>
 </section>
 
-<section class="view" id="view-cap-8">
+<section class="view" id="view-aula-8">
   <div class="wrap">
     <div class="top"><a href="#lista">Lista</a><div class="grow"></div><button type="button" data-zoom="-">A−</button><button type="button" data-zoom="+">A+</button></div>
-    <header class="hero"><div class="badge">Capítulo 8</div><h1>Reflexão, compromisso e oração</h1></header>
+    <header class="hero"><div class="badge">Aula 8</div><h1>Reflexão, compromisso e oração</h1></header>
     <article>
       <div class="saiba"><h2>Reserve uns minutos</h2>
       <ul class="lista">
@@ -303,8 +352,9 @@ ul.lista li { margin: .35rem 0; }
       <p>Senhor Jesus, ensina-nos a ser verdadeiramente tua Igreja. Que Cristo seja o nosso fundamento, que o Espírito Santo nos conduza e que o amor seja a marca dos nossos relacionamentos. Fortalece nossa comunhão, desperta nossos dons e ajuda-nos a cumprir tua missão. Que a Igreja Nova Vida em Cristo Itu seja uma família que acolhe, discipula, serve e anuncia o teu Evangelho. Em nome de Jesus. Amém.</p>
       <div class="pergunta"><strong>Versículo para guardar</strong><button type="button" class="ref" data-ref="ef219">Efésios 2:19</button></div>
       <p>A Igreja não é apenas um lugar ao qual vamos. É o povo ao qual pertencemos e a missão da qual participamos.</p>
+      <div class="reflexao"><strong>Para quem está começando</strong><p>Chegamos ao fim deste caminho — e, na verdade, é só o começo. Você já não é estrangeiro. Em Cristo, você é da família. Olhe para trás: o que mudou na sua forma de ver a igreja? Olhe para frente: com quem você pode cuidar? O desafio é concreto: três pessoas, uma conversa, uma oração. Não precisa ser bonito. Precisa ser sincero. Deus te acolheu. Agora Ele te convida a acolher. Pertencer é um presente. Participar é a resposta. Que a Nova Vida em Cristo Itu seja, para você, casa — e, através de você, casa para outros também.</p></div>
     </article>
-    <div class="pager"><a class="top-link" href="#cap-7">‹ Cap. 7</a><a class="top-link" href="#lista">Lista</a></div>
+    <div class="pager"><a class="top-link" href="#aula-7">‹ Aula 7</a><a class="top-link" href="#lista">Lista</a></div>
   </div>
 </section>
 
@@ -346,7 +396,11 @@ var VERSOS_DB = {
     overlay.classList.remove("on");
     if (h === "" || h === "inicio") { show("view-home"); return; }
     if (h === "lista") { show("view-lista"); return; }
-    if (h.indexOf("cap-") === 0) { show("view-" + h); return; }
+    if (h.indexOf("aula-") === 0 || h.indexOf("cap-") === 0) {
+      var n = h.replace("cap-", "aula-");
+      show("view-" + n);
+      return;
+    }
     show("view-home");
   }
   document.addEventListener("click", function (e) {
@@ -377,6 +431,6 @@ var VERSOS_DB = {
   route();
 })();
 </script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6e376378a6e91fe',t:'MTc5Nzk4Nzk2Ng=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6e376378a6e91fe',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6e38a2778cf7bc2',t:'MTc5Nzk4ODc4Mw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6e38a2778cf7bc2',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
